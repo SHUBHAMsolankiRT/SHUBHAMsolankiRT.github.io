@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shubham Solanki | Cloud Aspirant & NCC Cadet</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f5f7fc;--card:#ffffff;--text:#16202e;--muted:#58647a;--a:#2563eb;--b:#0d9488;--c:#e11d74;--line:#e1e6f0;--glow:rgba(37,99,235,.15)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0a0f1a;--card:#131b2a;--text:#e9eef8;--muted:#98a5bd;--a:#6ea0ff;--b:#2dd4bf;--c:#ff6fb0;--line:#223048;--glow:rgba(110,160,255,.18)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0a0f1a;--card:#131b2a;--text:#e9eef8;--muted:#98a5bd;--a:#6ea0ff;--b:#2dd4bf;--c:#ff6fb0;--line:#223048;--glow:rgba(110,160,255,.18)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:var(--a);text-decoration:none}
+#pg{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--a),var(--b),var(--c));z-index:50}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px}
+.logo{font-weight:800;font-size:1.1rem;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:16px;overflow-x:auto;font-size:.88rem;white-space:nowrap;scrollbar-width:none}
+nav a{color:var(--muted)}nav a:hover{color:var(--a)}
+#tg{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer;flex:none}
+main{max-width:1020px;margin:0 auto;padding:0 18px 40px}
+.hero{position:relative;padding:60px 0 30px;display:flex;gap:34px;align-items:center;flex-wrap:wrap}
+.hero::before{content:"";position:absolute;inset:-40px -20px auto auto;width:340px;height:340px;background:radial-gradient(circle,var(--glow),transparent 70%);z-index:-1;animation:fl 8s ease-in-out infinite}
+@keyframes fl{50%{transform:translate(-30px,25px)}}
+.av{width:150px;height:150px;border-radius:50%;padding:4px;background:conic-gradient(var(--a),var(--b),var(--c),var(--a));animation:sp 8s linear infinite;flex:none}
+@keyframes sp{to{transform:rotate(360deg)}}
+.av div{width:100%;height:100%;border-radius:50%;background:var(--card);display:flex;align-items:center;justify-content:center;font-size:3.4rem;font-weight:800;animation:sp 8s linear infinite reverse}
+.hero h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);line-height:1.15}
+.hero h1 span{background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.2rem;color:var(--b);font-weight:600;min-height:1.9rem;margin:8px 0}
+.cur::after{content:"|";animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.hero p{color:var(--muted);max-width:600px;margin:6px 0}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 13px;font-size:.84rem;margin:4px 6px 0 0;transition:.2s}
+.tag:hover{border-color:var(--a);transform:translateY(-2px)}
+.btns{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{padding:10px 20px;border-radius:10px;background:linear-gradient(90deg,var(--a),var(--c));color:#fff;font-weight:600;border:0;cursor:pointer;font-size:.95rem}
+.btn.o{background:none;border:1px solid var(--a);color:var(--a)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
+.st{background:var(--card);border:1px solid var(--line);border-radius:14px;text-align:center;padding:16px 8px}
+.st b{display:block;font-size:1.9rem;color:var(--a)}.st small{color:var(--muted)}
+section{padding:34px 0 4px}
+h2{font-size:1.6rem;margin:0 0 6px}
+h2::after{content:"";display:block;width:60px;height:4px;border-radius:9px;background:linear-gradient(90deg,var(--a),var(--c));margin-top:6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--a);box-shadow:0 10px 30px var(--glow)}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.muted,small{color:var(--muted)}
+.tl{border-left:2px solid var(--line);margin-left:7px;padding-left:22px}
+.tl .card{margin-bottom:14px;position:relative}
+.tl .card::before{content:"";position:absolute;left:-31px;top:22px;width:13px;height:13px;border-radius:50%;background:var(--a);border:3px solid var(--bg)}
+.pill{display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:99px;background:var(--glow);color:var(--a);font-weight:600;margin-bottom:6px}
+ul{margin:8px 0 0;padding-left:19px}li{margin:3px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--text);padding:6px 14px;border-radius:99px;cursor:pointer;font-size:.86rem}
+.tabs button.on{background:var(--a);color:#fff;border-color:var(--a)}
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sk div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.9rem;display:flex;align-items:center;gap:8px;transition:.2s}
+.sk div:hover{border-color:var(--b);transform:scale(1.04)}
+.bar{margin:11px 0}.bar span{display:flex;justify-content:space-between;font-size:.9rem}
+.bar i{display:block;height:8px;border-radius:9px;background:var(--line);margin-top:5px;overflow:hidden}
+.bar b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));border-radius:9px;transition:width 1.2s}
+.rm{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.rm div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;counter-increment:s;position:relative}
+.rm div::before{content:counter(s);position:absolute;right:12px;top:6px;font-size:2rem;font-weight:800;opacity:.12}
+.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+.ct a,.ct button.cp{color:inherit}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.cp{background:none;border:1px solid var(--line);border-radius:8px;padding:2px 10px;cursor:pointer;font-size:.8rem;color:var(--muted)}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.soc a{border:1px solid var(--line);border-radius:10px;padding:8px 16px;background:var(--card);font-weight:600}
+.soc a:hover{border-color:var(--a)}
+footer{text-align:center;color:var(--muted);padding:28px 18px;border-top:1px solid var(--line);font-size:.9rem}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:42px;height:42px;border-radius:50%;border:0;background:var(--a);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s}
+#top.s{opacity:1;pointer-events:auto}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<header>
+<span class="logo">Shubham.dev</span>
+<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#training">Training</a><a href="#ncc">NCC</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a></nav>
+<button id="tg" aria-label="Toggle theme">◐</button>
+</header>
+<main>
+<div class="hero">
+<div class="av"><div>S</div></div>
+<div>
+<h1>Hi, I’m <span>Shubham Solanki</span></h1>
+<div class="role"><span id="ty"></span><span class="cur"></span></div>
+<p>I aspire to proudly serve the nation by joining the Indian Army through technical entry schemes. My goal is to work as a Cloud Engineer or System Architect, managing, modernizing and securing critical defense IT networks and infrastructure.</p>
+<span class="tag">☁ AWS</span><span class="tag">🐧 Linux</span><span class="tag">🗄 SQL</span><span class="tag">☕ Java</span><span class="tag">🐍 Python</span><span class="tag">🎖 NCC “C” Certificate</span>
+<div class="btns"><a class="btn" href="#projects">View Projects</a><a class="btn o" id="rs" href="#">⬇ Download Resume</a><a class="btn o" href="#contact">Contact Me</a></div>
+</div>
+</div>
+
+<div class="stats rv">
+<div class="st"><b data-n="10">0</b><small>AWS services</small></div>
+<div class="st"><b data-n="60">0</b><small>WPM typing</small></div>
+<div class="st"><b data-n="30">0</b><small>Skills &amp; tools</small></div>
+<div class="st"><b data-n="2">0</b><small>Projects built</small></div>
+<div class="st"><b data-n="2">0</b><small>NCC camps</small></div>
+</div>
+
+<section id="about" class="rv">
+<h2>About Me</h2><p class="sub">Who I am, what I do and where I’m heading</p>
+<div class="grid">
+<div class="card"><h3>👋 My Story</h3><p>I’m from Saklana, Tehri Garhwal, Uttarakhand, and I’m based in Dehradun. I did my Polytechnic Diploma in Computer Science from Government Polytechnic Srinagar Garhwal and then joined B.Tech CSE (lateral entry) at Uttarakhand Technical University.</p><p>I learn by building: desktop apps, cloud labs and Linux practice, mostly using free and low-cost resources.</p></div>
+<div class="card"><h3>🎯 Career Objective</h3><p>To serve the nation in the Indian Army through technical entry schemes, and grow as a Cloud Engineer or System Architect who keeps defense IT networks modern, reliable and secure.</p></div>
+<div class="card"><h3>💡 What Drives Me</h3><ul><li>Discipline and service learned through NCC</li><li>Curiosity for cloud, infrastructure and data</li><li>Staying updated on tech, hackathons and government opportunities</li><li>Running and the share market as personal hobbies</li></ul></div>
+</div>
+</section>
+
+<section id="education" class="rv">
+<h2>Education</h2><p class="sub">My academic journey so far</p>
+<div class="tl">
+<div class="card"><span class="pill">2025 – 2028 · Pursuing</span><h3>B.Tech – Computer Science &amp; Engineering</h3><small>Uttarakhand Technical University · Lateral Entry</small><ul><li>3rd year, Faculty of Technology, VMSB UTU</li><li>Subjects covered: DSA, OOP, Discrete Structures, Digital Electronics, Python, Java, COA, Automata Theory, Cyber Security, Compiler Design</li></ul></div>
+<div class="card"><span class="pill">2022 – 2025</span><h3>Polytechnic Diploma – Computer Engineering (CSE)</h3><small>Government Polytechnic, Srinagar Garhwal</small><ul><li>Built the College Management System project</li><li>Completed Python training, got NSP scholarship twice and a company scholarship</li></ul></div>
+<div class="card"><span class="pill">2024</span><h3>Senior Secondary (XII) – Arts</h3><small>NIOS</small><p class="muted" style="margin:6px 0 0">Completed through NIOS alongside the diploma.</p></div>
+<div class="card"><span class="pill">2022</span><h3>Secondary (X) – Uttarakhand Board</h3><small>G.I.C. Ragar Gaon, Tehri Garhwal</small></div>
+</div>
+</section>
+
+<section id="skills" class="rv">
+<h2>Skills &amp; Tools</h2><p class="sub">Click a category to filter</p>
+<div class="tabs" id="tabs"></div>
+<div class="sk" id="sk"></div>
+<div class="grid" style="margin-top:20px">
+<div class="card"><h3>📊 Skill Levels</h3>
+<div class="bar"><span>AWS &amp; Cloud <em>Learning</em></span><i><b data-w="55"></b></i></div>
+<div class="bar"><span>Linux Administration</span><i><b data-w="60"></b></i></div>
+<div class="bar"><span>SQL &amp; MySQL</span><i><b data-w="65"></b></i></div>
+<div class="bar"><span>Java</span><i><b data-w="65"></b></i></div>
+<div class="bar"><span>Python</span><i><b data-w="65"></b></i></div>
+<div class="bar"><span>MS Excel &amp; Tableau</span><i><b data-w="70"></b></i></div>
+</div>
+<div class="card"><h3>🌐 Languages &amp; Extras</h3><ul><li>Hindi – spoken and written</li><li>English – written (spoken improving)</li><li>Typing speed: 60 words per minute</li><li>Basic knowledge of DBMS</li><li>Knowledge of AI</li><li>Basic knowledge of the stock market</li><li>Computer Organisation &amp; Architecture</li></ul></div>
+</div>
+</section>
+
+<section id="projects" class="rv">
+<h2>Projects</h2><p class="sub">Things I’ve built</p>
+<div class="grid">
+<div class="card"><span class="pill">Feb 2026 – Apr 2026</span><h3>📈 V-Trade Pro Desktop Application</h3><p>A dual-mode virtual stock trading desktop application developed with Java and Swing. It simulates real-world market mechanics and gives a paper-trading experience for both Equity and Futures &amp; Options (F&amp;O) segments.</p><ul><li>Equity and F&amp;O paper trading modes</li><li>Real market-style mechanics, with zero financial risk</li><li>Desktop GUI built using Java Swing</li></ul><div style="margin-top:10px"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">Stock Market</span></div><p style="margin:12px 0 0"><a class="plink" data-k="vtrade" href="#">🔗 View Project →</a></p></div>
+<div class="card"><span class="pill">Aug 2024 – Jan 2025</span><h3>🏫 College Management System</h3><p>A management system built during my diploma to handle college-style records and operations, as a hands-on application of programming and database concepts.</p><ul><li>Built during Polytechnic Diploma</li><li>Practical use of programming and DBMS basics</li></ul><div style="margin-top:10px"><span class="tag">DBMS</span><span class="tag">Programming</span></div><p style="margin:12px 0 0"><a class="plink" data-k="cms" href="#">🔗 View Project →</a></p></div>
+<div class="card" style="border-style:dashed;display:flex;flex-direction:column;justify-content:center;text-align:center"><span class="pill" style="align-self:center">Feb 2027</span><h3>🚧 8–9 New Projects Coming Soon</h3><p class="muted">Cloud, Linux, SQL and more, being built right now. Stay tuned!</p></div>
+</div>
+</section>
+
+<section id="training" class="rv">
+<h2>Training, Certifications &amp; Scholarships</h2><p class="sub">Learning beyond the classroom</p>
+<div class="grid">
+<div class="card"><span class="pill">Jul 2024 – Aug 2024</span><h3>🐍 Python Programming</h3><small>GICT Dehradun</small></div>
+<div class="card"><span class="pill">2024</span><h3>🐍 Python Programming</h3><small>NIST · Industrial training</small></div>
+<div class="card"><h3>🎓 NSP Scholarship</h3><small>National Scholarship Portal · received twice during diploma</small></div>
+<div class="card"><h3>🏅 Company Scholarship</h3><small>Received during polytechnic</small></div>
+</div>
+</section>
+
+<section id="ncc" class="rv">
+<h2>NCC &amp; Leadership</h2><p class="sub">Discipline, teamwork and service</p>
+<div class="grid">
+<div class="card"><h3>🎖 NCC Cadet – “C” Certificate</h3><p>Army Wing, Grade B, cadet rank. Attended NCC camps in 2024 and 2025.</p></div>
+<div class="card"><h3>🤝 Camp Leadership</h3><p>Served as NCC senior for two schools during a camp, guiding junior cadets and coordinating activities.</p></div>
+<div class="card"><h3>💪 Qualities Built</h3><ul><li>Leadership and coordination</li><li>Teamwork and discipline</li><li>Critical thinking and problem solving</li></ul></div>
+</div>
+</section>
+
+<section id="roadmap" class="rv">
+<h2>My Cloud Roadmap</h2><p class="sub">Where I’m heading next</p>
+<div class="rm">
+<div><b>Linux</b><br><small>Administration and shell</small></div>
+<div><b>Git</b><br><small>Version control</small></div>
+<div><b>SQL</b><br><small>Databases and queries</small></div>
+<div><b>AWS</b><br><small>Core services hands-on</small></div>
+<div><b>Cloud Practitioner</b><br><small>AWS CCP certification</small></div>
+<div><b>Solutions Architect</b><br><small>AWS SAA certification</small></div>
+</div>
+</section>
+
+<section id="contact" class="rv">
+<h2>Contact Me</h2><p class="sub">Let’s connect for internships, opportunities or collaboration</p>
+<div class="grid">
+<div class="card ct"><h3>📬 Get in touch</h3>
+<div class="row">✉ <a href="mailto:shubhamsolanki13025@gmail.com">shubhamsolanki13025@gmail.com</a><button class="cp" data-c="shubhamsolanki13025@gmail.com">Copy</button></div>
+<div class="row">📞 <a href="tel:+919675403858">+91 9675403858</a><button class="cp" data-c="+919675403858">Copy</button></div>
+<div class="row">📍 Dehradun, Uttarakhand</div>
+<div class="soc"><a data-k="github" href="#">GitHub</a><a data-k="portfolio" href="#">Portfolio</a><a data-k="linkedin" href="#">LinkedIn</a><a data-k="instagram" href="#">Instagram</a></div></div>
+<div class="card"><h3>✍ Quick message</h3>
+<input id="nm" placeholder="Your name" style="width:100%;margin:4px 0;padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)">
+<textarea id="ms" rows="4" placeholder="Your message" style="width:100%;margin:4px 0;padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-family:inherit"></textarea>
+<button class="btn" id="sd">Send via Email</button></div>
+</div>
+</section>
+</main>
+<footer>© 2026 Shubham Solanki · Made with ♥ in Uttarakhand · Jai Hind 🇮🇳</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<script>
+// EDIT YOUR REAL LINKS HERE
+var L={github:"#",portfolio:"#",linkedin:"#",instagram:"#",vtrade:"#",cms:"#",resume:"#"};
+document.querySelectorAll('[data-k]').forEach(function(a){a.href=L[a.dataset.k];if(L[a.dataset.k]!=="#"){a.target="_blank";a.rel="noopener"}});
+var rs=document.getElementById('rs');rs.href=L.resume;
+var S={"Cloud (AWS)":["☁ AWS","🖥 Amazon EC2","💾 Amazon EBS","🪣 Amazon S3","🗃 Amazon RDS","⚡ DynamoDB","🌍 Route 53","🚀 CloudFront","🔒 IAM","⚖ ELB","🕸 VPC"],
+"Programming":["🐍 Python","☕ Java","➕ C++","🌐 Web Development","🧮 Data Structures"],
+"Data":["🗄 SQL","🐬 MySQL","📊 Tableau","📗 MS Excel","📚 DBMS (basic)"],
+"Systems":["🐧 Linux Admin","🔧 Git","🔌 Computer Networks","🧠 COA","🤖 AI Knowledge"],
+"Soft Skills":["👑 Leadership","🧩 Problem Solving","🔍 Critical Thinking","🤝 Teamwork","📋 Coordination"],
+"Languages":["🇮🇳 Hindi (Spoken)","✍ Hindi (Written)","🇬🇧 English (Written)","⌨ Typing 60 WPM","📈 Stock Market (basic)"]};
+var tb=document.getElementById('tabs'),sk=document.getElementById('sk');
+function show(k){sk.innerHTML="";Object.keys(S).forEach(function(c){if(k==="All"||k===c)S[c].forEach(function(t){var d=document.createElement('div');d.textContent=t;sk.appendChild(d)})});
+tb.querySelectorAll('button').forEach(function(b){b.className=b.textContent===k?'on':''})}
+["All"].concat(Object.keys(S)).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){show(k)};tb.appendChild(b)});show("All");
+var R=["Aspiring Cloud Engineer","Future System Architect","NCC “C” Certificate Cadet","Indian Army Technical Aspirant"],ri=0,ci=0,del=false,ty=document.getElementById('ty');
+(function t(){var w=R[ri];ty.textContent=w.slice(0,ci);if(!del&&ci<w.length){ci++;setTimeout(t,70)}else if(!del){del=true;setTimeout(t,1400)}else if(ci>0){ci--;setTimeout(t,35)}else{del=false;ri=(ri+1)%R.length;setTimeout(t,300)}})();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');
+x.target.querySelectorAll('[data-w]').forEach(function(b){b.style.width=b.dataset.w+'%'});
+x.target.querySelectorAll('[data-n]').forEach(function(n){if(n.done)return;n.done=1;var T=+n.dataset.n,d=+(n.dataset.d||0),i=0;var iv=setInterval(function(){i++;n.textContent=(T*i/40).toFixed(d);if(i>=40){clearInterval(iv);n.textContent=T.toFixed(d)}},30)});
+io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+window.addEventListener('scroll',function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;document.getElementById('pg').style.width=p+'%';document.getElementById('top').classList.toggle('s',h.scrollTop>500)});
+document.getElementById('top').onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+document.querySelectorAll('.cp').forEach(function(b){b.onclick=function(){try{navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(function(){b.textContent='Copy'},1800)}});
+document.getElementById('sd').onclick=function(){var n=document.getElementById('nm').value,m=document.getElementById('ms').value;location.href='mailto:shubhamsolanki13025@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m)};
+document.getElementById('tg').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);r.setAttribute('data-theme',d?'light':'dark')};
+</script>
+</body>
+</html>
